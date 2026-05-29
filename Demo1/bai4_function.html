@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice Function</title>
+  </head>
+  <body>
+    <script>
+      /*
+      // 1. Ham tinh tong
+      function tinhTong(a, b) {
+        return a + b;
+      }
+      let sum = tinhTong(5, 6);
+      console.log(sum);
+
+      //2.Ham kiem tra chan,le
+      function checkChanLe(n) {
+        if (n % 2 == 0) return "Số chẵn";
+        else return "Số lẻ";
+      }
+      let b = 10;
+      console.log(checkChanLe(b));
+      // 3. Tinh giai thua
+      function giaiThua(n) {
+        if (n === 0) return 1;
+        let p = 1;
+        for (let i = 1; i <= n; i++) {
+          p *= i;
+        }
+        return p;
+      }
+      let c = 5;
+      console.log(giaiThua(c));
+      */
+      //Phan B
+      let tinhTong = (a, b) => a + b;
+
+      console.log(tinhTong(6, 9));
+
+      let checkChanLe = (n) => {
+        return n % 2 === 0 ? "Số chẵn" : "Số lẻ";
+      };
+      console.log(checkChanLe(9));
+
+      let binhPhuong = (n) => n * n;
+      console.log(binhPhuong(9));
+
+      //  Phan C: Tham so mac dinh
+      function xinChao(ten = "Cline") {
+        console.log(`xin chào, ${ten}!`);
+      }
+      xinChao("Nam");
+      xinChao();
+      // Phan D: Ham tra ve ham - closure
+      function taoBoiSo(n) {
+        return function (x) {
+          return x * n;
+        };
+      }
+      const gapDoi = taoBoiSo(2);
+      console.log(gapDoi(8)); // 16
+      console.log(gapDoi(20)); // 40
+
+      const gapBa = taoBoiSo(3);
+      console.log(gapBa(15)); // 15
+    </script>
+  </body>
+</html>

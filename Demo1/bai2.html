@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thực hành bài 2- Javascript</title>
+  </head>
+  <body>
+    <script>
+      console.log("========== PHẦN A: TOÁN TỬ SỐ HỌC ==========");
+
+      let a = 10,
+        b = 3;
+
+      console.log("a =", a, ", b =", b);
+      console.log("a + b =", a + b); // 13
+      console.log("a - b =", a - b); // 7
+      console.log("a * b =", a * b); // 30
+      console.log("a / b =", a / b); // 3.333...
+      console.log("a % b =", a % b); // 1 (phần dư)
+      console.log("a ** b =", a ** b); // 1000 (10^3)
+
+      // Tiền tố vs Hậu tố
+      let x = 5;
+      console.log("\n--- Tiền tố (++x) vs Hậu tố (x++) ---");
+      console.log("Giá trị ban đầu của x:", x);
+      console.log("++x:", ++x); // Tăng trước, in sau → 6
+      console.log("Sau ++x, x =", x); // 6
+
+      let y = 5;
+      console.log("\nGiá trị ban đầu của y:", y);
+      console.log("y++:", y++); // In trước, tăng sau → 5
+      console.log("Sau y++, y =", y); // 6
+
+      console.log("\n========== PHẦN B: TOÁN TỬ GÁN ==========");
+
+      let score = 10;
+      console.log("score ban đầu:", score);
+
+      score += 5; // score = score + 5
+      console.log("score += 5:", score); // 15
+
+      score -= 3; // score = score - 3
+      console.log("score -= 3:", score); // 12
+
+      score *= 2; // score = score * 2
+      console.log("score *= 2:", score); // 24
+
+      score /= 4; // score = score / 4
+      console.log("score /= 4:", score); // 6
+
+      console.log("\n========== PHẦN C: TOÁN TỬ SO SÁNH ==========");
+
+      let so1 = 10,
+        so2 = 5;
+
+      console.log("so1 =", so1, ", so2 =", so2);
+      console.log("so1 > so2:", so1 > so2); // true
+      console.log("so1 < so2:", so1 < so2); // false
+      console.log("so1 >= so2:", so1 >= so2); // true
+      console.log("so1 <= so2:", so1 <= so2); // false
+
+      // == vs ===
+      console.log("\n--- == vs === ---");
+      console.log('5 == "5":', 5 == "5"); // true (chỉ so giá trị)
+      console.log('5 === "5":', 5 === "5"); // false (khác kiểu)
+      console.log('5 != "5":', 5 != "5"); // false
+      console.log('5 !== "5":', 5 !== "5"); // true
+
+      console.log("\n========== PHẦN D: TOÁN TỬ LOGIC ==========");
+
+      let tuoi = 20;
+      let coBang = true;
+      let coKinhNghiem = false;
+
+      // AND (&&) - Tất cả đều đúng
+      console.log("tuoi >= 18 && coBang:", tuoi >= 18 && coBang); // true
+      console.log("tuoi >= 18 && coKinhNghiem:", tuoi >= 18 && coKinhNghiem); // false
+
+      // OR (||) - Chỉ cần 1 cái đúng
+      console.log("coBang || coKinhNghiem:", coBang || coKinhNghiem); // true
+      console.log("tuoi < 18 || coKinhNghiem:", tuoi < 18 || coKinhNghiem); // false
+
+      // NOT (!) - Phủ định
+      console.log("!coBang:", !coBang); // false
+      console.log("!coKinhNghiem:", !coKinhNghiem); // true
+
+      // Kết hợp
+      console.log("\n--- Kết hợp nhiều điều kiện ---");
+      let duDieuKien = (tuoi >= 18 && coBang) || !coKinhNghiem;
+      console.log("(tuoi >= 18 && coBang) || !coKinhNghiem:", duDieuKien);
+
+      console.log("\n========== PHẦN E: CÂU HỎI KIỂM TRA ==========");
+
+      // 1. 5 + "5" = ?
+      console.log('5 + "5" =', 5 + "5"); // "55" (number + string = string)
+
+      // 2. 0.1 + 0.2 === 0.3 ?
+      console.log("0.1 + 0.2 =", 0.1 + 0.2); // 0.30000000000000004
+      console.log("0.1 + 0.2 === 0.3:", 0.1 + 0.2 === 0.3); // false (lỗi floating point)
+
+      // 3. !!"hello" = ?
+      console.log('!!"hello":', !!"hello"); // true (truthy value)
+      console.log('!!"":', !!""); // false (falsy value)
+      console.log("!!0:", !!0); // false
+      console.log("!!1:", !!1); // true
+    </script>
+  </body>
+</html>

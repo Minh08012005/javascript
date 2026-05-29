@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luyện tập bài 3 bổ sung</title>
+  </head>
+  <body>
+    <script>
+      //   console.log("\n Tam giác vuông ngược:");
+      //   for (let i = 5; i >= 1; i--) {
+      //     let dong = "";
+      //     for (let j = 1; j <= i; j++) {
+      //       dong += "* ";
+      //     }
+      //     console.log(dong);
+      //   }
+
+      // Vẽ hình bằng vòng lặp:
+      for (let i = 1; i <= 5; i++) {
+        let dong = "";
+        for (j = 1; j <= 5 - i; j++) {
+          dong += " ";
+        }
+        for (let j = 1; j <= i; j++) {
+          dong += "*";
+        }
+        console.log(dong);
+      }
+
+      // Day so ngto tu 1 den 50
+      for (let n = 2; n <= 50; n++) {
+        let is_prime = true;
+        for (let j = 2; j <= Math.sqrt(n); j++) {
+          if (n % j == 0) {
+            is_prime = false;
+            break;
+          }
+        }
+        if (is_prime) {
+          console.log(n + " là số nguyên tố");
+        }
+      }
+      for (let i = 1; i <= 30; i++) {
+        if (i % 3 === 0 && i % 5 === 0) {
+          console.log("FizzBuzz");
+        } else if (i % 3 === 0) {
+          console.log("Fizz");
+        } else if (i % 5 === 0) {
+          console.log("Buzz");
+        } else {
+          console.log(i);
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BÀI 2: luyện tập bổ sung</title>
+  </head>
+  <body>
+    <script>
+       console.log("========== BÀI 1: TÍNH ĐIỂM TRUNG BÌNH ==========");
+        
+        const diemToan = 8, diemVan = 7, diemAnh = 9;
+        const diemAVG = (diemToan + diemAnh + diemVan) / 3;
+        
+        console.log("Điểm Toán:", diemToan);
+        console.log("Điểm Văn:", diemVan);
+        console.log("Điểm Anh:", diemAnh);
+        console.log("Điểm trung bình:", diemAVG.toFixed(2)); // Làm tròn 2 số
+        console.log("Học sinh đạt loại:", diemAVG >= 8 ? "Giỏi" : "Khá");
+        
+        console.log("\n========== BÀI 2: KIỂM TRA NĂM NHUẬN ==========");
+        
+        // Có thể dùng prompt hoặc gán cứng giá trị
+        const year = 2024; // Thử với 2024, 2025, 1900, 2000
+        const laNamNhuan = year % 400 === 0 || (year % 4 === 0 && year % 100 !== 0);
+        
+        console.log("Năm:", year);
+        console.log("Kết quả:", laNamNhuan ? "Đây là năm nhuận" : "Đây không phải năm nhuận");
+        
+        // Dùng if/else
+        if (year % 400 === 0 || (year % 4 === 0 && year % 100 !== 0)) {
+            console.log("(if/else) Đây là năm nhuận");
+        } else {
+            console.log("(if/else) Đây không phải năm nhuận");
+        }
+        
+        console.log("\n========== BÀI 3: CHUYỂN ĐỔI NHIỆT ĐỘ ==========");
+        
+        const doC = 30;
+        const doF = doC * 9/5 + 32;
+        
+        console.log("Nhiệt độ (°C):", doC);
+        console.log("Nhiệt độ (°F):", doF);
+        
+        // Thêm chuyển ngược lại
+        const doF2 = 86;
+        const doC2 = (doF2 - 32) * 5/9;
+        console.log("\nChuyển ngược:");
+        console.log("86°F =", doC2.toFixed(1) + "°C");
+        
+        console.log("\n========== KẾT THÚC BÀI TẬP ==========");
+    </script>
+</html>

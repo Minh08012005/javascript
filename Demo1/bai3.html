@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luyện tập thực hành với bài 3</title>
+  </head>
+  <body>
+    <script>
+      console.log("========== PHẦN A: SWITCH/CASE ==========");
+
+      const thu = 3; // Có thể đổi thành prompt
+      switch (thu) {
+        case 1:
+          console.log("Chủ nhật");
+          break;
+        case 2:
+          console.log("Thứ hai");
+          break;
+        case 3:
+          console.log("Thứ ba");
+          break;
+        case 4:
+          console.log("Thứ tư");
+          break;
+        case 5:
+          console.log("Thứ năm");
+          break;
+        case 6:
+          console.log("Thứ sáu");
+          break;
+        case 7:
+          console.log("Thứ bảy");
+          break;
+        default:
+          console.log("Không hợp lệ");
+      }
+
+      console.log("\n========== PHẦN B: VÒNG LẶP FOR ==========");
+
+      // 1. In số 1-10
+      console.log("Số từ 1 đến 10:");
+      for (let i = 1; i <= 10; i++) {
+        console.log(i);
+      }
+
+      // 2. Bảng cửu chương 5
+      console.log("\nBảng cửu chương 5:");
+      for (let i = 1; i <= 10; i++) {
+        console.log(`5 x ${i} = ${5 * i}`);
+      }
+
+      // 3. Tổng 1-100
+      let sum = 0;
+      for (let i = 1; i <= 100; i++) {
+        sum += i;
+      }
+      console.log(`\nTổng 1-100 = ${sum}`); // 5050
+
+      console.log("\n========== PHẦN C: VÒNG LẶP WHILE ==========");
+
+      // Số chẵn 0-20
+      console.log("Số chẵn 0-20:");
+      let num = 0;
+      while (num <= 20) {
+        console.log(num);
+        num += 2;
+      }
+
+      // Đếm ngược
+      console.log("\nĐếm ngược 10-0:");
+      let n = 10;
+      while (n >= 0) {
+        console.log(n);
+        n--;
+      }
+
+      console.log("\n========== PHẦN D: VÒNG LẶP LỒNG NHAU ==========");
+
+      // Hình chữ nhật 3x5
+      console.log("Hình chữ nhật 3x5:");
+      for (let i = 1; i <= 3; i++) {
+        let dong = "";
+        for (let j = 1; j <= 5; j++) {
+          dong += "* ";
+        }
+        console.log(dong);
+      }
+
+      // Tam giác vuông
+      console.log("\nTam giác vuông 5 dòng:");
+      for (let i = 1; i <= 5; i++) {
+        let dong = "";
+        for (let j = 1; j <= i; j++) {
+          dong += "* ";
+        }
+        console.log(dong);
+      }
+
+      // Bonus: Tam giác vuông ngược
+      console.log("\nTam giác vuông ngược:");
+      for (let i = 5; i >= 1; i--) {
+        let dong = "";
+        for (let j = 1; j <= i; j++) {
+          dong += "* ";
+        }
+        console.log(dong);
+      }
+    </script>
+  </body>
+</html>

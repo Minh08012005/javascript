@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // __Yêu cầu 1:__ Khai báo các biến sau và dùng `typeof` để in ra kiểu dữ liệu của chúng:
+      var a = 42;
+      var b = "JavaScript";
+      var c = true;
+      var d = null;
+      var e;
+      var f = {};
+      var g = [];
+      var h = function () {};
+      console.log("Kiểu của a: ", typeof a);
+      console.log("Kiểu của b: ", typeof b);
+      console.log("Kiểu của c: ", typeof c);
+      console.log("Kiểu của d: ", typeof d);
+      console.log("Kiểu của e: ", typeof e);
+      console.log("Kiểu của f: ", typeof f);
+      console.log("Kiểu của g: ", typeof g);
+      console.log("Kiểu của h: ", typeof h);
+
+      ///__Yêu cầu 2:__ Tạo một biến result1 có giá trị `"10" + 5` và một biến result2 có giá trị `"10" - 5`. Dùng `console.log` in ra kết quả và kiểu dữ liệu của từng biến. Giải thích tại sao lại có sự khác biệt?
+      var result1 = "10" + 5;
+      var result2 = "10" - 5;
+      console.log("result1 = ", result1);
+      console.log("kieu du lieu: ", typeof result1);
+      console.log("result2 =  ", result2);
+      console.log("kieu du lieu: ", typeof result2);
+
+      /*
+           Khi chạy code thì cho ra 2 kết quả khác nhau là 105 và 5.
+           Và kiểu dữ liệu của chúng là string và number. Ở đây có thể thấy javascript tự động ép kiểu khi có phép cộng thì thành chuỗi string. Còn với phép trừ thì ép "10" thành số nên kiểu sẽ là number.
+           */
+      // Trường hợp đặc biệt với dấu +
+      console.log(1 + 2 + "3"); // "33" hay "123"?
+      console.log("3" + 1 + 2); // "312" hay "33"?
+
+      //   yêu cầu 3: Ép kiểu tường minh (explicit coercion):js
+      // Chuyển string "123" thành number
+      // Chuyển number 456 thành string
+      // Chuyển string "true" thành boolean
+      // Chuyển number 0 thành boolean
+      var x = "123";
+      console.log("Kiểu của x ban đầu: ", typeof x);
+      console.log("Kiểu của x sau khi chuyển: ", typeof Number(x));
+      var y = 456;
+      console.log("Kiểu của y sau khi chuyển: ", typeof String(y));
+      var z = "true";
+      console.log("Kiểu của z sau khi chuyển: ", typeof Boolean(z));
+      var t = 0;
+
+      console.log("Kiểu của t sau khi chuyển: ", typeof Boolean(t));
+
+      //  Yêu cầu 4: Đoán kết quả trước khi chạy:
+      /*
+      1. Kq = "123"
+      2. kq = "33"
+      3. kq = 3
+      4. kq = 10;
+      5. kq = 5;
+      6. false
+      7. false
+      8. true
+      */
+      console.log(1 + "2" + 3);
+      console.log(1 + 2 + "3");
+      console.log("5" - "2");
+      console.log("5" * "2");
+      console.log("10" / "2");
+      console.log(!"hello");
+      console.log(!!"");
+      console.log(Boolean("false"));
+    </script>
+  </body>
+</html>

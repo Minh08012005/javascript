@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài 1 - Biến và Kiểu dữ liệu</title>
+  </head>
+  <body>
+    <h1>Bài tập JavaScript - Bài 1 (Code Mẫu)</h1>
+    <script>
+      console.log("=== PHẦN 1: KHAI BÁO BIẾN ===");
+
+      // 1. Khai báo biến
+      let ten = "Mai Minh";
+      const tuoi = 21;
+      var diaChi = "99 Nguyen Chi Thanh";
+
+      console.log("1. Giá trị ban đầu:");
+      console.log("ten:", ten);
+      console.log("tuoi:", tuoi);
+      console.log("diaChi:", diaChi);
+
+      console.log("\n=== PHẦN 2: THỬ THAY ĐỔI GIÁ TRỊ ===");
+
+      // 2. Thử thay đổi giá trị
+      ten = "Nguyen Van A"; // let: ĐƯỢC thay đổi
+      console.log("2. Sau khi thay đổi ten (let):", ten);
+
+      // tuoi = 22; // const: KHÔNG ĐƯỢC - sẽ báo lỗi nếu bỏ comment
+      // console.log("Nếu thử thay đổi tuoi (const) sẽ báo lỗi");
+
+      diaChi = "Xuan Tien, Ha Noi"; // var: ĐƯỢC thay đổi
+      console.log("3. Sau khi thay đổi diaChi (var):", diaChi);
+
+      // var có thể redeclare
+      var diaChi = "Dia chi moi"; // var: ĐƯỢC khai báo lại
+      console.log("4. Sau khi redeclare diaChi (var):", diaChi);
+
+      console.log("\n=== PHẦN 3: KIỂU DỮ LIỆU ===");
+
+      // 3. Kiểm tra kiểu dữ liệu
+      console.log("Kiểu của ten (string):", typeof ten);
+      console.log("Kiểu của tuoi (number):", typeof tuoi);
+      console.log("Kiểu của diaChi (string):", typeof diaChi);
+
+      // 4. Các kiểu dữ liệu khác
+      let soLuong = 100; // number
+      let daDangKy = true; // boolean
+      let giaTriRong = null; // null
+      let chuaXacDinh; // undefined
+
+      console.log("\n5. Các kiểu dữ liệu khác:");
+      console.log("soLuong:", soLuong, "- Kiểu:", typeof soLuong);
+      console.log("daDangKy:", daDangKy, "- Kiểu:", typeof daDangKy);
+      console.log("giaTriRong:", giaTriRong, "- Kiểu:", typeof giaTriRong);
+      console.log("chuaXacDinh:", chuaXacDinh, "- Kiểu:", typeof chuaXacDinh);
+
+      console.log("\n=== PHẦN 4: ĐẶC ĐIỂM THÚ VỊ ===");
+
+      // typeof null trả về "object" (đây là bug trong JavaScript)
+      console.log("typeof null:", typeof null); // "object" (đặc biệt!)
+
+      // Biến chưa gán giá trị là undefined
+      console.log("Biến chưa xác định:", typeof chuaXacDinh); // "undefined"
+    </script>
+  </body>
+</html>
